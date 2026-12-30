@@ -1,6 +1,6 @@
 Package: sasonr.lang
 Title: Tools for SAS Program Text
-Version: 0.0.0.9000
+Version: 0.0.0.9001
 Authors@R: person("Kaiping", "Yang", role = c("aut", "cre", "cph"), email = "1260146556@qq.com")
 Description: Tokenise SAS code into tokens with their line and column, keep
     a lossless token table that gives back the source text, read tokens with

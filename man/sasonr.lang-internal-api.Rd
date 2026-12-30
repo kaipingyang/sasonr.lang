@@ -10,6 +10,7 @@
 \alias{expect_kw}
 \alias{expect_semi}
 \alias{expect_type}
+\alias{is_format_ahead}
 \alias{is_kw}
 \alias{is_op}
 \alias{lang_abort_syntax}
@@ -20,6 +21,8 @@
 \alias{list_field_values}
 \alias{list_walk}
 \alias{new_parser}
+\alias{parse_format}
+\alias{parse_put_input_format}
 \alias{parse_sas_constant}
 \alias{sas_infix}
 \alias{sas_lex}
