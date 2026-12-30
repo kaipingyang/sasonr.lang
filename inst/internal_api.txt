@@ -1,0 +1,11 @@
+# Internal exports of sasonr.lang used by sasonr.
+# 8 names. Every name is an alias of the sasonr.lang-internal-api
+# topic, which carries @keywords internal.
+lang_abort_syntax
+lang_abort_unsupported
+lex_cpp
+lex_tokens
+sas_lex
+sas_tokens
+tokens_semantic
+trivia_kinds
