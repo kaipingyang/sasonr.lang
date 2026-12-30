@@ -19,6 +19,7 @@
 \alias{list_field_values}
 \alias{list_walk}
 \alias{new_parser}
+\alias{parse_sas_constant}
 \alias{sas_infix}
 \alias{sas_lex}
 \alias{sas_op_after}
