@@ -9,11 +9,11 @@
 #'
 #' @name sasonr.lang-internal-api
 #' @aliases advance ast_fold ast_open ast_set at_eof expect_kw
-#' @aliases expect_semi expect_type is_kw is_op lang_abort_syntax lang_abort_unsupported
-#' @aliases lex_cpp lex_tokens list_field_values list_walk new_parser parse_sas_constant
-#' @aliases sas_infix sas_lex sas_op_after sas_op_check sas_op_compare sas_prefix_op
-#' @aliases sas_tokens tk_adjacent tk_col tk_int tk_line tk_low
-#' @aliases tk_type tk_val tok_desc tokens_semantic trivia_kinds
+#' @aliases expect_semi expect_type is_kw is_op lang_abort_syntax lang_abort_syntax_numbered
+#' @aliases lang_abort_unsupported lex_cpp lex_tokens list_field_values list_walk new_parser
+#' @aliases parse_sas_constant sas_infix sas_lex sas_op_after sas_op_check sas_op_compare
+#' @aliases sas_prefix_op sas_tokens tk_adjacent tk_col tk_int tk_line
+#' @aliases tk_low tk_type tk_val tok_desc tokens_semantic trivia_kinds
 #' @keywords internal
 NULL
 
@@ -28,6 +28,7 @@ NULL
 #' @export is_kw
 #' @export is_op
 #' @export lang_abort_syntax
+#' @export lang_abort_syntax_numbered
 #' @export lang_abort_unsupported
 #' @export lex_cpp
 #' @export lex_tokens

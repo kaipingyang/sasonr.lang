@@ -18,3 +18,32 @@ test_that("unsupported conditions carry the classes and message", {
   expect_identical(conditionMessage(e), "Unsupported: feature (SAS line 2)")
   expect_identical(e$sas_line, 2L)
 })
+
+test_that("numbered syntax conditions carry the classes, fields and message", {
+  e <- tryCatch(
+    lang_abort_syntax_numbered(
+      "Expecting an arithmetic operator. (ERROR 388-185)",
+      4L,
+      12L,
+      ")",
+      also = "ERROR 76-322: Syntax error, statement will be ignored."
+    ),
+    error = identity
+  )
+  expect_identical(
+    class(e),
+    c("sasonr_syntax_error", "sasonr_error", "rlang_error", "error", "condition")
+  )
+  expect_identical(
+    conditionMessage(e),
+    "Syntax error: Expecting an arithmetic operator. (ERROR 388-185) (SAS line 4)"
+  )
+  expect_identical(e$sas_line, 4L)
+  expect_identical(e$sas_col, 12L)
+  expect_identical(e$sas_token, ")")
+  expect_identical(e$sas_also, "ERROR 76-322: Syntax error, statement will be ignored.")
+  expect_true(e$sas_wrap)
+  expect_null(e$sas_syserr)
+  e <- tryCatch(lang_abort_syntax_numbered("bad (ERROR 22-322)", NULL, NULL, ";"), error = identity)
+  expect_identical(conditionMessage(e), "Syntax error: bad (ERROR 22-322)")
+})

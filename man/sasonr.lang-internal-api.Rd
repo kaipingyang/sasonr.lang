@@ -13,6 +13,7 @@
 \alias{is_kw}
 \alias{is_op}
 \alias{lang_abort_syntax}
+\alias{lang_abort_syntax_numbered}
 \alias{lang_abort_unsupported}
 \alias{lex_cpp}
 \alias{lex_tokens}
