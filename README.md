@@ -1,9 +1,11 @@
 # sasonr.lang
 
-`sasonr.lang` is the language layer of
-[sasonr](https://kaipingyang.github.io/sasonr/): the SAS tokeniser, the
-lossless token table, the token cursor of the statement parsers, the walkers
-of syntax trees and the syntax condition classes.
+`sasonr.lang` provides tools for SAS program text in R: tokenise SAS code
+into tokens with their line and column, keep a lossless token table that
+gives back the source text, read tokens with a cursor when writing a parser, and
+walk syntax trees. It is the language layer that the parsers of
+[sasonr](https://kaipingyang.github.io/sasonr/) share, and a base for tools
+that read SAS code, such as linters, formatters and code analysers.
 
 Inspired by the public SAS 9.4 documentation, sasonr.lang implements similar
 language tools in R to help SAS programmers work in R more easily. Features

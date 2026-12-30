@@ -4,9 +4,9 @@
 \name{sasonr.lang-package}
 \alias{sasonr.lang}
 \alias{sasonr.lang-package}
-\title{sasonr.lang: SAS Language Infrastructure for 'sasonr'}
+\title{sasonr.lang: Tools for SAS Program Text}
 \description{
-The language layer of 'sasonr': the SAS tokeniser, the lossless token table, the token cursor of the statement parsers, the walkers of syntax trees and the syntax condition classes. Inspired by the public SAS 9.4 documentation, it implements similar language tools in R to help SAS programmers work in R more easily. Features it does not support fail loud instead of being approximated. Compatibility with SAS is not guaranteed. sasonr.lang is not affiliated with, endorsed by, or sponsored by SAS Institute Inc. SAS is a registered trademark of SAS Institute Inc.
+Tokenise SAS code into tokens with their line and column, keep a lossless token table that gives back the source text, read tokens with a cursor when writing a parser, and walk syntax trees. It is the language layer that the parsers of 'sasonr' share, and a base for tools that read SAS code, such as linters, formatters and code analysers. Inspired by the public SAS 9.4 documentation, it implements similar language tools in R to help SAS programmers work in R more easily. Features it does not support fail loud instead of being approximated. Compatibility with SAS is not guaranteed. sasonr.lang is not affiliated with, endorsed by, or sponsored by SAS Institute Inc. SAS is a registered trademark of SAS Institute Inc.
 }
 \seealso{
 Useful links:
