@@ -22,10 +22,11 @@ remotes::install_github("kaipingyang/sasonr.lang")
 
 ## Example
 
-The tokeniser splits SAS text into tokens with their line and column.
+The tokeniser behind `sasonr::sas_lex()` splits SAS text into tokens with
+their line and column.
 
 ```r
-sasonr.lang::sas_lex("x = 1;")
+sasonr::sas_lex("x = 1;")
 #> # A tibble: 4 × 4
 #>   type  value  line   col
 #>   <chr> <chr> <int> <int>

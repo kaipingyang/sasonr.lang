@@ -1,8 +1,10 @@
 test_that("ast_fold() visits children in order and combines their results", {
   tree <- list(node = "add", args = list(list(node = "num", v = 1), list(node = "num", v = 2)))
-  seen <- character()
+  seen <- character(3)
+  k <- 0L
   sum_tree <- function(e) {
-    seen[length(seen) + 1L] <<- e$node
+    k <<- k + 1L
+    seen[k] <<- e$node
     if (e$node == "num") {
       return(e$v)
     }
