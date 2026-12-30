@@ -19,7 +19,12 @@
 \alias{list_field_values}
 \alias{list_walk}
 \alias{new_parser}
+\alias{sas_infix}
 \alias{sas_lex}
+\alias{sas_op_after}
+\alias{sas_op_check}
+\alias{sas_op_compare}
+\alias{sas_prefix_op}
 \alias{sas_tokens}
 \alias{tk_adjacent}
 \alias{tk_col}
