@@ -1,7 +1,10 @@
 # Internal exports of sasonr.lang used by sasonr.
-# 24 names. Every name is an alias of the sasonr.lang-internal-api
+# 29 names. Every name is an alias of the sasonr.lang-internal-api
 # topic, which carries @keywords internal.
 advance
+ast_fold
+ast_open
+ast_set
 at_eof
 expect_kw
 expect_semi
@@ -12,6 +15,8 @@ lang_abort_syntax
 lang_abort_unsupported
 lex_cpp
 lex_tokens
+list_field_values
+list_walk
 new_parser
 sas_lex
 sas_tokens

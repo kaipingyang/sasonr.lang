@@ -8,14 +8,18 @@
 #' core package imports them. They are not a stable user interface.
 #'
 #' @name sasonr.lang-internal-api
-#' @aliases advance at_eof expect_kw expect_semi expect_type is_kw
-#' @aliases is_op lang_abort_syntax lang_abort_unsupported lex_cpp lex_tokens new_parser
-#' @aliases sas_lex sas_tokens tk_adjacent tk_col tk_int tk_line
-#' @aliases tk_low tk_type tk_val tok_desc tokens_semantic trivia_kinds
+#' @aliases advance ast_fold ast_open ast_set at_eof expect_kw
+#' @aliases expect_semi expect_type is_kw is_op lang_abort_syntax lang_abort_unsupported
+#' @aliases lex_cpp lex_tokens list_field_values list_walk new_parser sas_lex
+#' @aliases sas_tokens tk_adjacent tk_col tk_int tk_line tk_low
+#' @aliases tk_type tk_val tok_desc tokens_semantic trivia_kinds
 #' @keywords internal
 NULL
 
 #' @export advance
+#' @export ast_fold
+#' @export ast_open
+#' @export ast_set
 #' @export at_eof
 #' @export expect_kw
 #' @export expect_semi
@@ -26,6 +30,8 @@ NULL
 #' @export lang_abort_unsupported
 #' @export lex_cpp
 #' @export lex_tokens
+#' @export list_field_values
+#' @export list_walk
 #' @export new_parser
 #' @export sas_lex
 #' @export sas_tokens

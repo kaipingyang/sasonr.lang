@@ -3,6 +3,9 @@
 \name{sasonr.lang-internal-api}
 \alias{sasonr.lang-internal-api}
 \alias{advance}
+\alias{ast_fold}
+\alias{ast_open}
+\alias{ast_set}
 \alias{at_eof}
 \alias{expect_kw}
 \alias{expect_semi}
@@ -13,6 +16,8 @@
 \alias{lang_abort_unsupported}
 \alias{lex_cpp}
 \alias{lex_tokens}
+\alias{list_field_values}
+\alias{list_walk}
 \alias{new_parser}
 \alias{sas_lex}
 \alias{sas_tokens}

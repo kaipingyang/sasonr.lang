@@ -26,7 +26,7 @@ The tokeniser splits SAS text into tokens with their line and column.
 
 ```r
 sasonr.lang::sas_lex("x = 1;")
-#> # A tibble: 4 x 4
+#> # A tibble: 4 × 4
 #>   type  value  line   col
 #>   <chr> <chr> <int> <int>
 #> 1 name  x         1     1
