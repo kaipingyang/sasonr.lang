@@ -2,12 +2,28 @@
 % Please edit documentation in R/internal-exports.R
 \name{sasonr.lang-internal-api}
 \alias{sasonr.lang-internal-api}
+\alias{advance}
+\alias{at_eof}
+\alias{expect_kw}
+\alias{expect_semi}
+\alias{expect_type}
+\alias{is_kw}
+\alias{is_op}
 \alias{lang_abort_syntax}
 \alias{lang_abort_unsupported}
 \alias{lex_cpp}
 \alias{lex_tokens}
+\alias{new_parser}
 \alias{sas_lex}
 \alias{sas_tokens}
+\alias{tk_adjacent}
+\alias{tk_col}
+\alias{tk_int}
+\alias{tk_line}
+\alias{tk_low}
+\alias{tk_type}
+\alias{tk_val}
+\alias{tok_desc}
 \alias{tokens_semantic}
 \alias{trivia_kinds}
 \title{Internal language-layer API used by sasonr}
