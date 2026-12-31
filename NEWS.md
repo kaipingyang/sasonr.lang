@@ -1,5 +1,11 @@
 # sasonr.lang (development version)
 
+## sasonr.lang 0.0.0.9002
+
+* The syntax of data set options (`parse_ds_options()`, with
+  `parse_varlist_item()` and `parse_rename_pairs()`), shared by the DATA step
+  and PROC SQL. The WHERE= expression is read by a parser the caller passes in.
+
 ## sasonr.lang 0.0.0.9001
 
 * The operator table of SAS expressions: binding powers, associativity and
