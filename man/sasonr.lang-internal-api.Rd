@@ -21,9 +21,12 @@
 \alias{list_field_values}
 \alias{list_walk}
 \alias{new_parser}
+\alias{parse_ds_options}
 \alias{parse_format}
 \alias{parse_put_input_format}
+\alias{parse_rename_pairs}
 \alias{parse_sas_constant}
+\alias{parse_varlist_item}
 \alias{sas_infix}
 \alias{sas_lex}
 \alias{sas_op_after}

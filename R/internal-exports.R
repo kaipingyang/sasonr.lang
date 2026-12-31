@@ -11,7 +11,8 @@
 #' @aliases advance ast_fold ast_open ast_set at_eof expect_kw
 #' @aliases expect_semi expect_type is_format_ahead is_kw is_op lang_abort_syntax
 #' @aliases lang_abort_syntax_numbered lang_abort_unsupported lex_cpp lex_tokens list_field_values list_walk
-#' @aliases new_parser parse_format parse_put_input_format parse_sas_constant sas_infix sas_lex
+#' @aliases new_parser parse_ds_options parse_format parse_put_input_format parse_rename_pairs
+#' @aliases parse_sas_constant parse_varlist_item sas_infix sas_lex
 #' @aliases sas_op_after sas_op_check sas_op_compare sas_prefix_op sas_tokens tk_adjacent
 #' @aliases tk_col tk_int tk_line tk_low tk_type tk_val
 #' @aliases tok_desc tokens_semantic trivia_kinds
@@ -37,9 +38,12 @@ NULL
 #' @export list_field_values
 #' @export list_walk
 #' @export new_parser
+#' @export parse_ds_options
 #' @export parse_format
 #' @export parse_put_input_format
+#' @export parse_rename_pairs
 #' @export parse_sas_constant
+#' @export parse_varlist_item
 #' @export sas_infix
 #' @export sas_lex
 #' @export sas_op_after
