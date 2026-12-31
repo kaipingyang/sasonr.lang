@@ -11,6 +11,7 @@
 #' @aliases advance ast_fold ast_open ast_set at_eof expect_kw
 #' @aliases expect_semi expect_type is_format_ahead is_kw is_op lang_abort_syntax
 #' @aliases lang_abort_syntax_numbered lang_abort_unsupported lex_cpp lex_tokens list_field_values list_walk
+#' @aliases is_alpha_cp is_name_cp mac_auto_ro mac_auto_rw mac_auto_write mv_valid_name
 #' @aliases new_parser parse_ds_options parse_format parse_put_input_format parse_rename_pairs
 #' @aliases parse_sas_constant parse_varlist_item sas_infix
 #' @aliases sas_op_after sas_op_check sas_op_compare sas_prefix_op sas_tokens tk_adjacent
@@ -30,6 +31,12 @@ NULL
 #' @export is_format_ahead
 #' @export is_kw
 #' @export is_op
+#' @export is_alpha_cp
+#' @export is_name_cp
+#' @export mac_auto_ro
+#' @export mac_auto_rw
+#' @export mac_auto_write
+#' @export mv_valid_name
 #' @export lang_abort_syntax
 #' @export lang_abort_syntax_numbered
 #' @export lang_abort_unsupported

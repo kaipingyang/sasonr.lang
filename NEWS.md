@@ -1,5 +1,9 @@
 # sasonr.lang (development version)
 
+* Internal: `mv_valid_name`, `mac_auto_write`, the automatic macro variable
+  name lists and the code-point helpers `is_alpha_cp`/`is_name_cp` join the
+  internal API (0.0.0.9004).
+
 ## sasonr.lang 0.0.0.9003
 
 * `sas_lex()` is documented here as the public tokeniser of the package

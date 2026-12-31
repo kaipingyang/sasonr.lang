@@ -20,6 +20,12 @@
 \alias{lex_tokens}
 \alias{list_field_values}
 \alias{list_walk}
+\alias{is_alpha_cp}
+\alias{is_name_cp}
+\alias{mac_auto_ro}
+\alias{mac_auto_rw}
+\alias{mac_auto_write}
+\alias{mv_valid_name}
 \alias{new_parser}
 \alias{parse_ds_options}
 \alias{parse_format}
