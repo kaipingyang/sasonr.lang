@@ -1,5 +1,12 @@
 # sasonr.lang (development version)
 
+## sasonr.lang 0.0.0.9003
+
+* `sas_lex()` is documented here as the public tokeniser of the package
+  (it was documented only through sasonr).
+* The parser building blocks listed under 0.0.0.9001 and 0.0.0.9002 are
+  internal API exported for sasonr, not meant to be called directly.
+
 ## sasonr.lang 0.0.0.9002
 
 * The syntax of data set options (`parse_ds_options()`, with

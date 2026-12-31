@@ -2,6 +2,9 @@ url: https://kaipingyang.github.io/sasonr.lang/
 template:
   bootstrap: 5
 reference:
+- title: Tokens
+  contents:
+  - sas_lex
 - title: Internal
   contents:
   - has_keyword("internal")

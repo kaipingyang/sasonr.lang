@@ -6,8 +6,24 @@
 # One C++ core gives both token tables: lex_tokens() (the parser's tokens) and,
 # in its lossless mode, sas_tokens() (R/lex_lossless.R).
 
-# Tokenize SAS source code: the parser's tokens, or with `lossless = TRUE`
-# the lossless token table (lex_lossless.R).
+#' Tokenize SAS source code
+#'
+#' Splits SAS program text into tokens with their line and column. Keywords are
+#' not reserved: every word is a `name` token.
+#'
+#' @param text SAS source (character; multiple elements are joined by newlines).
+#' @param lossless If `TRUE`, return the lossless token table instead: every
+#'   character of the source belongs to one row, comments, whitespace and line
+#'   feeds included, so `paste0(tok$text, collapse = "")` gives the source back.
+#' @return A tibble with columns `type`, `value`, `line`, `col`; with
+#'   `lossless = TRUE`, a tibble with columns `id`, `kind`, `text`, `value`,
+#'   `line`, `col`, `end_line`, `end_col`, where `kind` is a token type or one
+#'   of `ws`, `newline`, `comment` (and `error` for characters that do not form
+#'   a token).
+#' @examples
+#' sas_lex("x = substr(name, 1, 3); /* comment */")
+#' sas_lex("x = 1; /* comment */", lossless = TRUE)
+#' @export
 sas_lex <- function(text, lossless = FALSE) {
   if (isTRUE(lossless)) {
     return(sas_tokens(text))

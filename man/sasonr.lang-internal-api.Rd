@@ -28,7 +28,6 @@
 \alias{parse_sas_constant}
 \alias{parse_varlist_item}
 \alias{sas_infix}
-\alias{sas_lex}
 \alias{sas_op_after}
 \alias{sas_op_check}
 \alias{sas_op_compare}

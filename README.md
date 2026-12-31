@@ -24,11 +24,12 @@ remotes::install_github("kaipingyang/sasonr.lang")
 
 ## Example
 
-The tokeniser behind `sasonr::sas_lex()` splits SAS text into tokens with
-their line and column.
+`sas_lex()` splits SAS text into tokens with their line and column.
 
 ```r
-sasonr::sas_lex("x = 1;")
+library(sasonr.lang)
+
+sas_lex("x = 1;")
 #> # A tibble: 4 × 4
 #>   type  value  line   col
 #>   <chr> <chr> <int> <int>
@@ -37,3 +38,6 @@ sasonr::sas_lex("x = 1;")
 #> 3 num   1         1     5
 #> 4 semi  ;         1     6
 ```
+
+With `lossless = TRUE` every character of the source, comments and blanks
+included, belongs to one row, so the table gives the source text back.
