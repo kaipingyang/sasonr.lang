@@ -1,5 +1,5 @@
 # Internal exports of sasonr.lang used by sasonr.
-# 39 names. Every name is an alias of the sasonr.lang-internal-api
+# 42 names. Every name is an alias of the sasonr.lang-internal-api
 # topic, which carries @keywords internal.
 advance
 ast_fold
@@ -20,9 +20,12 @@ lex_tokens
 list_field_values
 list_walk
 new_parser
+parse_ds_options
 parse_format
 parse_put_input_format
+parse_rename_pairs
 parse_sas_constant
+parse_varlist_item
 sas_infix
 sas_lex
 sas_op_after
