@@ -21,8 +21,10 @@ parse_ds_options <- function(p, context, parse_where = NULL) {
     advance(p, 2L)
     if (opt %in% c("keep", "drop")) {
       items <- list()
+      n <- 0L
       while (tk_type(p) == "name" && !is_op(p, "=", 1L)) {
-        items <- c(items, list(parse_varlist_item(p)))
+        n <- n + 1L
+        items[n] <- list(parse_varlist_item(p))
       }
       opts[[opt]] <- items
     } else if (opt == "rename") {
