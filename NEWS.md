@@ -1,5 +1,9 @@
 # sasonr.lang (development version)
 
+* Documentation: fuller `sas_lex()` and `sas_src()` example in the README
+  and reference page with comments, DATA step, PROC SQL and date literals
+  (0.0.0.9006).
+
 * `sas_src()` and its `print()` method move here from sasonr as the public
   source text record of a step (0.0.0.9005).
 

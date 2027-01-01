@@ -21,8 +21,30 @@
 #'   of `ws`, `newline`, `comment` (and `error` for characters that do not form
 #'   a token).
 #' @examples
-#' sas_lex("x = substr(name, 1, 3); /* comment */")
-#' sas_lex("x = 1; /* comment */", lossless = TRUE)
+#' library(sasonr.lang)
+#' old_opt <- options(cli.unicode = FALSE)
+#' prog <- "/* block comment */
+#' data work.b;
+#'   set work.a;
+#'   if x > 1 then y = x * 2;
+#'   s = 'ok';
+#'   d = '01JAN2027'd;
+#' run;
+#' * note;
+#' proc sql;
+#'   create table c as select x, count(*) as n from b group by x;
+#' quit;
+#' proc print data=c; run;"
+#'
+#' cat(prog, sep = "\n")
+#' tok <- sas_lex(prog)
+#' head(tok, 20)
+#' table(tok$type)
+#' sum(tok$line %in% c(1L, 8L))
+#' sum(tok$type == "op" & tok$value == "*")
+#' options(old_opt)
+#' lines <- strsplit(prog, "\n", fixed = TRUE)[[1]]
+#' sas_src(9:11, paste(lines[9:11], collapse = "\n"))
 #' @export
 sas_lex <- function(text, lossless = FALSE) {
   if (isTRUE(lossless)) {
