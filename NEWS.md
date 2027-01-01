@@ -1,5 +1,8 @@
 # sasonr.lang (development version)
 
+* `sas_src()` and its `print()` method move here from sasonr as the public
+  source text record of a step (0.0.0.9005).
+
 * Internal: `mv_valid_name`, `mac_auto_write`, the automatic macro variable
   name lists and the code-point helpers `is_alpha_cp`/`is_name_cp` join the
   internal API (0.0.0.9004).

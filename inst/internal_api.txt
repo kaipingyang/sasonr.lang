@@ -1,5 +1,5 @@
 # Internal exports of sasonr.lang used by sasonr.
-# 48 names. Every name is an alias of the sasonr.lang-internal-api
+# 49 names. Every name is an alias of the sasonr.lang-internal-api
 # topic, which carries @keywords internal.
 advance
 ast_fold
@@ -38,6 +38,7 @@ sas_op_after
 sas_op_check
 sas_op_compare
 sas_prefix_op
+sas_src
 sas_tokens
 tk_adjacent
 tk_col
